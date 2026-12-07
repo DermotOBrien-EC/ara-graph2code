@@ -27,7 +27,7 @@ Repository = "https://github.com/DermotOBrien-EC/ara-graph2code"
 # --extra step2`. jsonschema validates the A3 results contract.
 step2 = [
     "numpy==1.26.0",
-    "scikit-learn==1.2.2",
+    "scikit-learn==1.9.1",
     "pandas==2.1.1",
 ]
 
