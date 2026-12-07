@@ -28,7 +28,7 @@ Repository = "https://github.com/DermotOBrien-EC/ara-graph2code"
 step2 = [
     "numpy==1.26.0",
     "scikit-learn==1.2.2",
-    "pandas==2.1.1",
+    "pandas==3.1.2",
 ]
 
 # PEP 735 dependency group: installed by plain `uv sync` by default (unlike
