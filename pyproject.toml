@@ -26,7 +26,7 @@ Repository = "https://github.com/DermotOBrien-EC/ara-graph2code"
 # networkx-only; these install on demand via `pip install .[step2]` / `uv sync
 # --extra step2`. jsonschema validates the A3 results contract.
 step2 = [
-    "numpy==1.26.0",
+    "numpy==2.4.6",
     "scikit-learn==1.2.2",
     "pandas==2.1.1",
 ]
