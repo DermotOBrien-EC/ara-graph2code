@@ -1,0 +1,20 @@
+{
+  "paper_id": "arXiv:2205.13504",
+  "method_class": "stochastic",
+  "requirements_lock": "requirements.lock",
+  "imports": ["numpy", "pandas", "torch"],
+  "cells": {
+    "ETTh1_h96": {
+      "dataset": "ETTh1", "horizon": 96, "metric": "mse", "scale": "standardized",
+      "value": 0.375, "tolerance": 0.01, "authors_repo_value": 0.3841, "spec_flaw": {"present": false}
+    },
+    "ETTh1_h336": {
+      "dataset": "ETTh1", "horizon": 336, "metric": "mse", "scale": "standardized",
+      "value": 0.439, "tolerance": 0.02, "authors_repo_value": 0.4469, "spec_flaw": {"present": false}
+    },
+    "ETTm1_h96": {
+      "dataset": "ETTm1", "horizon": 96, "metric": "mse", "scale": "standardized",
+      "value": 0.299, "tolerance": 0.01, "authors_repo_value": 0.3012, "spec_flaw": {"present": false}
+    }
+  }
+}

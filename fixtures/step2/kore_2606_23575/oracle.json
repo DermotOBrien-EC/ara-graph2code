@@ -1,0 +1,147 @@
+{
+  "paper_id": "arXiv:2606.23575",
+  "method": "KORE (Kolmogorov-optimal Order-aware Resolution Estimation)",
+  "method_class": "deterministic",
+  "task_shape": "tabular",
+  "requirements_lock": "requirements.lock",
+  "imports": [
+    "numpy",
+    "pandas",
+    "scikit-learn",
+    "scipy"
+  ],
+  "cells": {
+    "Nguyen-1_test": {
+      "dataset": "Nguyen-1",
+      "horizon": 1,
+      "metric": "rmse",
+      "scale": "test",
+      "value": 0.000759,
+      "tolerance": 7.59e-06,
+      "spec_flaw": {
+        "present": false
+      }
+    },
+    "Nguyen-4_test": {
+      "dataset": "Nguyen-4",
+      "horizon": 1,
+      "metric": "rmse",
+      "scale": "test",
+      "value": 0.002063,
+      "tolerance": 2.063e-05,
+      "spec_flaw": {
+        "present": false
+      }
+    },
+    "Nguyen-5_test": {
+      "dataset": "Nguyen-5",
+      "horizon": 1,
+      "metric": "rmse",
+      "scale": "test",
+      "value": 0.000252,
+      "tolerance": 2.52e-06,
+      "spec_flaw": {
+        "present": false
+      }
+    },
+    "Nguyen-7_test": {
+      "dataset": "Nguyen-7",
+      "horizon": 1,
+      "metric": "rmse",
+      "scale": "test",
+      "value": 0.001108,
+      "tolerance": 1.108e-05,
+      "spec_flaw": {
+        "present": false
+      }
+    },
+    "Nguyen-9-2d-add_test": {
+      "dataset": "Nguyen-9-2d-add",
+      "horizon": 1,
+      "metric": "rmse",
+      "scale": "test",
+      "value": 0.0004,
+      "tolerance": 4e-06,
+      "spec_flaw": {
+        "present": false
+      }
+    },
+    "Nguyen-10-2d-int_test": {
+      "dataset": "Nguyen-10-2d-int",
+      "horizon": 1,
+      "metric": "rmse",
+      "scale": "test",
+      "value": 0.000665,
+      "tolerance": 6.65e-06,
+      "spec_flaw": {
+        "present": false
+      }
+    },
+    "Friedman-1-5d_test": {
+      "dataset": "Friedman-1-5d",
+      "horizon": 1,
+      "metric": "rmse",
+      "scale": "test",
+      "value": 0.009275,
+      "tolerance": 9.275e-05,
+      "spec_flaw": {
+        "present": false
+      }
+    },
+    "Friedman-2-4d_test": {
+      "dataset": "Friedman-2-4d",
+      "horizon": 1,
+      "metric": "rmse",
+      "scale": "test",
+      "value": 0.084253,
+      "tolerance": 0.00084253,
+      "spec_flaw": {
+        "present": false
+      }
+    },
+    "Franke-2d_test": {
+      "dataset": "Franke-2d",
+      "horizon": 1,
+      "metric": "rmse",
+      "scale": "test",
+      "value": 0.004756,
+      "tolerance": 4.756e-05,
+      "spec_flaw": {
+        "present": false
+      }
+    },
+    "Oscillator_test": {
+      "dataset": "Oscillator",
+      "horizon": 1,
+      "metric": "rmse",
+      "scale": "test",
+      "value": 0.005638,
+      "tolerance": 5.638e-05,
+      "spec_flaw": {
+        "present": false
+      }
+    },
+    "SparseAdd-20d_test": {
+      "dataset": "SparseAdd-20d",
+      "horizon": 1,
+      "metric": "rmse",
+      "scale": "test",
+      "value": 0.003199,
+      "tolerance": 3.199e-05,
+      "spec_flaw": {
+        "present": false
+      }
+    },
+    "SparsePair-10d_test": {
+      "dataset": "SparsePair-10d",
+      "horizon": 1,
+      "metric": "rmse",
+      "scale": "test",
+      "value": 0.001722,
+      "tolerance": 1.722e-05,
+      "spec_flaw": {
+        "present": false
+      }
+    }
+  }
+}

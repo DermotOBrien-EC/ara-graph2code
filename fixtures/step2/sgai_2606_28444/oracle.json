@@ -1,0 +1,47 @@
+{
+  "paper_id": "arXiv:2606.28444",
+  "method": "S-GAI (full, highlighted threshold)",
+  "method_class": "stochastic",
+  "task_shape": "tabular",
+  "requirements_lock": "requirements.lock",
+  "imports": [
+    "numpy",
+    "pandas",
+    "torch"
+  ],
+  "cells": {
+    "MNIST_test": {
+      "dataset": "MNIST",
+      "horizon": 1,
+      "metric": "accuracy",
+      "scale": "test",
+      "value": 98.02,
+      "tolerance": 2.94,
+      "spec_flaw": {
+        "present": false
+      }
+    },
+    "Fashion-MNIST_test": {
+      "dataset": "Fashion-MNIST",
+      "horizon": 1,
+      "metric": "accuracy",
+      "scale": "test",
+      "value": 89.0,
+      "tolerance": 2.67,
+      "spec_flaw": {
+        "present": false
+      }
+    },
+    "CIFAR-10_test": {
+      "dataset": "CIFAR-10",
+      "horizon": 1,
+      "metric": "accuracy",
+      "scale": "test",
+      "value": 52.11,
+      "tolerance": 2.46,
+      "spec_flaw": {
+        "present": false
+      }
+    }
+  }
+}

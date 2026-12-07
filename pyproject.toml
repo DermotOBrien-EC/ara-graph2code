@@ -1,0 +1,84 @@
+[build-system]
+requires = ["setuptools>=68.0", "setuptools-scm"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ara_step1_graph2code"
+version = "1.0.0"
+description = "Step 1 of the Agentic Reproducibility Assessment (ARA): graph-to-code."
+requires-python = ">=3.11"
+# networkx is a real runtime dependency: the codegen path loads the reference
+# `repro_scoring.build_graph` (upstream_ara), which imports networkx at module
+# top. Shipping it in the frozen base removes a per-arm dependency-setup confound.
+dependencies = ["networkx>=3.6,<4"]
+
+[project.scripts]
+ara-step1-graph2code = "ara_step1_graph2code.cli:main"
+ara-step2 = "ara_step2.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/DermotOBrien-EC/ara-graph2code"
+Repository = "https://github.com/DermotOBrien-EC/ara-graph2code"
+
+[project.optional-dependencies]
+# Heavy runtime deps for the Step-2 reproduction module's EXECUTION environment
+# only (pinned to the session's validated reproduction). The frozen v1 base stays
+# networkx-only; these install on demand via `pip install .[step2]` / `uv sync
+# --extra step2`. jsonschema validates the A3 results contract.
+step2 = [
+    "numpy==1.26.0",
+    "scikit-learn==1.2.2",
+    "pandas==2.1.1",
+]
+
+# PEP 735 dependency group: installed by plain `uv sync` by default (unlike
+# optional-dependencies extras), so `uv run pytest` works out of the box.
+[dependency-groups]
+dev = [
+    "pytest>=7.0",
+    "ruff>=0.4",
+    "mypy>=1.0",
+    # Parses the frozen methodology recipe.yaml files in
+    # experiments/agentic-methods/tests/test_protocols_complete.py (R1-03).
+    "pyyaml>=6.0",
+    # Validates the Step-2 A3 results contract (results.schema.json) in
+    # tests/test_step2_harness.py so the schema is CI-checked, not skipped.
+    "jsonschema>=4",
+    # Extracts paper.txt from the paper PDF for Step-2 staging (a trusted
+    # preprocessing step, host-side only; staging.extract_paper_text).
+    "pypdf>=4",
+]
+
+[tool.ruff]
+target-version = "py311"
+line-length = 88
+# out/ holds curated RUN EVIDENCE (model-authored synthesized modules, blind-run
+# scripts) — exhibits, not project code; useful_repos/ is local reference
+# checkouts (gitignored); docs/figures holds the report's figure-plotting
+# utility; scripts/ holds operational experiment drivers (subprocess pools,
+# manual file handles). Lint gates skip these tooling dirs, not the package.
+extend-exclude = ["out", "useful_repos", "docs/figures", "scripts"]
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "N", "W", "UP", "B", "S", "SIM"]
+# S101: allow assert in tests; S603/S607: subprocess usage flagged case-by-case
+ignore = ["S101"]
+
+[tool.ruff.lint.per-file-ignores]
+"tests/**/*.py" = ["S", "B"]
+"experiments/**/tests/**/*.py" = ["S", "B"]
+
+[tool.mypy]
+python_version = "3.11"
+warn_return_any = true
+warn_unused_configs = true
+ignore_missing_imports = true
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = ["--strict-markers", "--strict-config"]
+markers = [
+    "real_client: out-of-CI tests that require explicit provider/network/API approval",
+    "needs_deps: Step-2 tests requiring the [step2] optional deps + fetched data; run locally",
+    "needs_docker: Step-2 tests requiring a reachable Docker daemon; run locally",
+]

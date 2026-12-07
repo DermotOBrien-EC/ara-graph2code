@@ -1,0 +1,56 @@
+{
+  "paper_id": "reprobench_paper_100_minimal",
+  "nodes_source": [
+    {
+      "node_id": "src_benchmark_tasks",
+      "name": "Benchmark tasks",
+      "source_quote": "The benchmark tasks are used as the input corpus.",
+      "reproducibility_score": 100
+    }
+  ],
+  "nodes_process": [
+    {
+      "node_id": "meth_01",
+      "process_type": "method",
+      "name": "Load and split benchmark tasks",
+      "input_ids": ["src_benchmark_tasks"],
+      "outcomes": ["train_split", "eval_split"],
+      "source_quote": "Tasks are loaded and split into train and evaluation sets.",
+      "reproducibility_score": 90
+    },
+    {
+      "node_id": "meth_02",
+      "process_type": "method",
+      "name": "Train baseline model",
+      "input_ids": ["train_split"],
+      "outcomes": ["trained_model"],
+      "source_quote": "A baseline model is trained on the training split.",
+      "reproducibility_score": 80
+    },
+    {
+      "node_id": "meth_03",
+      "process_type": "experiment",
+      "name": "Evaluate benchmark results",
+      "input_ids": ["trained_model", "eval_split"],
+      "outcomes": ["sink_fig1", "sink_tab1"],
+      "source_quote": "Evaluation produces Figure 1 and Table 1.",
+      "reproducibility_score": 80
+    }
+  ],
+  "nodes_sink": [
+    {
+      "node_id": "sink_fig1",
+      "name": "Figure 1",
+      "input_ids": ["accuracy_curve"],
+      "source_quote": "Figure 1 shows the accuracy curve.",
+      "reproducibility_score": 70
+    },
+    {
+      "node_id": "sink_tab1",
+      "name": "Table 1",
+      "input_ids": ["summary_metrics"],
+      "source_quote": "Table 1 reports summary metrics.",
+      "reproducibility_score": 70
+    }
+  ]
+}

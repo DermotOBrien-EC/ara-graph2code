@@ -1,0 +1,17 @@
+{
+  "paper_id": "fixture_malformed",
+  "nodes_source": [
+    {"name": "Dataset that is missing its node_id", "reproducibility_score": 100}
+  ],
+  "nodes_process": [
+    {
+      "node_id": "meth_01",
+      "process_type": "method",
+      "input_ids": ["src_demo"],
+      "outcomes": ["sink_fig1"]
+    }
+  ],
+  "nodes_sink": [
+    {"node_id": "sink_fig1", "input_ids": []}
+  ]
+}

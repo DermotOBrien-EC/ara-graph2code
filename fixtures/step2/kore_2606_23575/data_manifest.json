@@ -1,0 +1,167 @@
+{
+  "master_seed": 2026,
+  "n_seeds": 5,
+  "degree": 3,
+  "noise_frac": 0.01,
+  "n_test": 3000,
+  "files": {
+    "Nguyen-1": {
+      "sha256": "a94fb5fa82104153cdb8ef09905318be271697cbb6c97e4f73ef71911f1c4172",
+      "bytes": 838846,
+      "d": 1,
+      "n_train": 500,
+      "rows": 17500
+    },
+    "Nguyen-4": {
+      "sha256": "bc3eb9939021330b347e53b1e64ad9e143c15dec13e2b1131504673748e17bda",
+      "bytes": 838781,
+      "d": 1,
+      "n_train": 500,
+      "rows": 17500
+    },
+    "Nguyen-5": {
+      "sha256": "ec521cb60d40657602cb1e6228f34f10d9de085aeb61361e10b229111889dfe7",
+      "bytes": 849127,
+      "d": 1,
+      "n_train": 500,
+      "rows": 17500
+    },
+    "Nguyen-7": {
+      "sha256": "4fa67e251c73bb1ea7bb68151453e2a7b736347c7011d57cf60dd9339ac3792e",
+      "bytes": 803303,
+      "d": 1,
+      "n_train": 500,
+      "rows": 17500
+    },
+    "Nguyen-9-2d-add": {
+      "sha256": "e668ff2f6a13f8c9ba25f562a69e291135b2ce82a287403d954d8bdb99b4cb89",
+      "bytes": 1337861,
+      "d": 2,
+      "n_train": 1000,
+      "rows": 20000
+    },
+    "Nguyen-10-2d-int": {
+      "sha256": "2ccba681852d5243c9ed4ccf72962b5f1f8be5b55f4fd50f121de154286a5377",
+      "bytes": 1337553,
+      "d": 2,
+      "n_train": 1000,
+      "rows": 20000
+    },
+    "Oscillator": {
+      "sha256": "a76f150766a70592c80e0ff868ae150475e64f7b731e27060ee7dca1e113c6d4",
+      "bytes": 835905,
+      "d": 1,
+      "n_train": 500,
+      "rows": 17500
+    },
+    "Franke-2d": {
+      "sha256": "d4f44761d603baac722d49833ac243801445b34832efc3e2f2cc2eb0e28aaf7a",
+      "bytes": 1344057,
+      "d": 2,
+      "n_train": 1000,
+      "rows": 20000
+    },
+    "Friedman-1-5d": {
+      "sha256": "56d4cf493bf76b43dbb4d9fc707b034fcab269114851745598dae7fa48d60d3c",
+      "bytes": 3157355,
+      "d": 5,
+      "n_train": 2000,
+      "rows": 25000
+    },
+    "Friedman-2-4d": {
+      "sha256": "fcc18aeacb8c0497415177702e6de1d080607926f875f5db5a5a9e54768480e7",
+      "bytes": 2647252,
+      "d": 4,
+      "n_train": 2000,
+      "rows": 25000
+    },
+    "SparseAdd-20d": {
+      "sha256": "8b7f36fe9e0679c152a73f34462142b7f1e78daa0472cc6048139c4bf1a8bb86",
+      "bytes": 12832197,
+      "d": 20,
+      "n_train": 3000,
+      "rows": 30000
+    },
+    "SparsePair-10d": {
+      "sha256": "e447ace8f550e9e10adec2c8915d91e1ede6901387c7a72312a857e24bb049e7",
+      "bytes": 5678589,
+      "d": 10,
+      "n_train": 2000,
+      "rows": 25000
+    }
+  },
+  "verification": {
+    "Nguyen-1": {
+      "table2": 0.000759,
+      "mean_rmse_direct": 0.0007589079388799638,
+      "mean_rmse_from_csv": 0.0007589079388799638,
+      "match": true
+    },
+    "Nguyen-4": {
+      "table2": 0.002063,
+      "mean_rmse_direct": 0.0020631681007204873,
+      "mean_rmse_from_csv": 0.0020631681007204873,
+      "match": true
+    },
+    "Nguyen-5": {
+      "table2": 0.000252,
+      "mean_rmse_direct": 0.00025161331287760396,
+      "mean_rmse_from_csv": 0.00025161331287760396,
+      "match": true
+    },
+    "Nguyen-7": {
+      "table2": 0.001108,
+      "mean_rmse_direct": 0.0011084869539283453,
+      "mean_rmse_from_csv": 0.0011084869539283453,
+      "match": true
+    },
+    "Nguyen-9 (2D add)": {
+      "table2": 0.0004,
+      "mean_rmse_direct": 0.0004004162163614589,
+      "mean_rmse_from_csv": 0.0004004162163614589,
+      "match": true
+    },
+    "Nguyen-10 (2D int)": {
+      "table2": 0.000665,
+      "mean_rmse_direct": 0.0006653670514809754,
+      "mean_rmse_from_csv": 0.0006653670514809754,
+      "match": true
+    },
+    "Oscillator": {
+      "table2": 0.005638,
+      "mean_rmse_direct": 0.005637769236446476,
+      "mean_rmse_from_csv": 0.005637769236446476,
+      "match": true
+    },
+    "Franke (2D)": {
+      "table2": 0.004756,
+      "mean_rmse_direct": 0.004755971271328338,
+      "mean_rmse_from_csv": 0.004755971271328338,
+      "match": true
+    },
+    "Friedman-1 (5D)": {
+      "table2": 0.009275,
+      "mean_rmse_direct": 0.009274662616534627,
+      "mean_rmse_from_csv": 0.009274662616534627,
+      "match": true
+    },
+    "Friedman-2 (4D)": {
+      "table2": 0.084253,
+      "mean_rmse_direct": 0.08425318228282136,
+      "mean_rmse_from_csv": 0.08425318228282136,
+      "match": true
+    },
+    "SparseAdd-20D": {
+      "table2": 0.003199,
+      "mean_rmse_direct": 0.0031985745050340116,
+      "mean_rmse_from_csv": 0.0031985745050340116,
+      "match": true
+    },
+    "SparsePair-10D": {
+      "table2": 0.001722,
+      "mean_rmse_direct": 0.0017218730663013993,
+      "mean_rmse_from_csv": 0.0017218730663013993,
+      "match": true
+    }
+  }
+}

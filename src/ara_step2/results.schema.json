@@ -1,0 +1,20 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://ara.local/step2/results.schema.json",
+  "title": "ARA Step-2 results records",
+  "description": "The A3 output contract: an executed module writes this JSON list of structured metric records to the harness-provided --out <path>.",
+  "type": "array",
+  "maxItems": 64,
+  "items": {
+    "type": "object",
+    "additionalProperties": false,
+    "required": ["dataset", "horizon", "metric", "scale", "value"],
+    "properties": {
+      "dataset": {"type": "string", "minLength": 1},
+      "horizon": {"type": "integer", "minimum": 1},
+      "metric": {"type": "string", "minLength": 1},
+      "scale": {"type": "string", "minLength": 1},
+      "value": {"type": "number"}
+    }
+  }
+}

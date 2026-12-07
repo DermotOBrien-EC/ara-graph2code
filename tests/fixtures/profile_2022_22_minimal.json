@@ -1,0 +1,104 @@
+{
+  "paper_id": "2022_22_minimal",
+  "nodes_source": [
+    {
+      "node_id": "src_german_credit",
+      "name": "German Credit",
+      "source_quote": "We use the German Credit dataset.",
+      "reproducibility_score": 100
+    },
+    {
+      "node_id": "src_compas",
+      "name": "COMPAS",
+      "source_quote": "We use the COMPAS dataset.",
+      "reproducibility_score": 100
+    },
+    {
+      "node_id": "src_drug_consumption",
+      "name": "Drug Consumption",
+      "source_quote": "We use the Drug Consumption dataset.",
+      "reproducibility_score": 100
+    }
+  ],
+  "nodes_process": [
+    {
+      "node_id": "meth_01",
+      "process_type": "method",
+      "name": "Data Preparation and Splitting",
+      "input_ids": [
+        "src_german_credit",
+        "src_compas",
+        "src_drug_consumption"
+      ],
+      "outcomes": [
+        "train_german_credit",
+        "test_german_credit",
+        "train_compas",
+        "test_compas",
+        "train_drug_consumption",
+        "test_drug_consumption"
+      ],
+      "source_quote": "Each dataset is split into train and test partitions.",
+      "reproducibility_score": 80
+    },
+    {
+      "node_id": "meth_02",
+      "process_type": "method",
+      "name": "Adversarial Attack Generation",
+      "input_ids": [
+        "train_german_credit",
+        "train_compas",
+        "train_drug_consumption"
+      ],
+      "outcomes": [
+        "poisoned_german_credit",
+        "poisoned_compas",
+        "poisoned_drug_consumption"
+      ],
+      "parameters_mentioned": {
+        "lambda": "attack weighting",
+        "tau": "threshold",
+        "epsilon": "perturbation budget"
+      },
+      "source_quote": "We generate poisoned training sets with lambda, tau, and epsilon.",
+      "reproducibility_score": 70
+    },
+    {
+      "node_id": "meth_03",
+      "process_type": "experiment",
+      "name": "Final Evaluation and Results",
+      "input_ids": [
+        "poisoned_german_credit",
+        "poisoned_compas",
+        "poisoned_drug_consumption"
+      ],
+      "outcomes": [
+        "sink_fig2",
+        "sink_fig3"
+      ],
+      "source_quote": "We evaluate the final poisoned models and report Figure 2 and Figure 3.",
+      "reproducibility_score": 60
+    }
+  ],
+  "nodes_sink": [
+    {
+      "node_id": "sink_fig2",
+      "name": "Figure 2",
+      "input_ids": [
+        "metrics_german_credit",
+        "metrics_compas"
+      ],
+      "source_quote": "Figure 2 reports the German Credit and COMPAS metrics.",
+      "reproducibility_score": 70
+    },
+    {
+      "node_id": "sink_fig3",
+      "name": "Figure 3",
+      "input_ids": [
+        "metrics_drug_consumption"
+      ],
+      "source_quote": "Figure 3 reports the Drug Consumption metrics.",
+      "reproducibility_score": 70
+    }
+  ]
+}

@@ -1,0 +1,257 @@
+{
+  "_draft": true,
+  "_extraction": {
+    "backend": "frontier",
+    "model": "gpt-5.5",
+    "reasoning_effort": "high",
+    "model_calls": 1,
+    "finish_reason": "stop",
+    "method_class_detector": {
+      "proposal": "stochastic",
+      "evidence": {
+        "deterministic": {},
+        "stochastic": {
+          "epochs": 12,
+          "learning-rate": 2,
+          "optimizer": 4,
+          "batch-size": 3,
+          "dropout": 1,
+          "early-stopping": 1,
+          "weight-decay": 1,
+          "deep-learning": 2
+        }
+      },
+      "note": "training vocabulary only"
+    },
+    "warnings": [
+      "stochastic draft has no 'imports': the brief defaults to the closed-form stack; add the method's packages (the DLinear fixture needed numpy/pandas/torch)"
+    ],
+    "promote": "review every value and tolerance against the paper, add 'imports' if the method needs packages beyond the closed-form stack, then DELETE the _draft key and save as oracle.json"
+  },
+  "paper_id": "arXiv:2606.01339",
+  "method_class": "stochastic",
+  "requirements_lock": "requirements.lock",
+  "cells": {
+    "ETTh1_h96": {
+      "dataset": "ETTh1",
+      "horizon": 96,
+      "metric": "mse",
+      "scale": "train-standardized space",
+      "value": 0.373,
+      "tolerance": 0.0075,
+      "spec_flaw": {
+        "present": false
+      }
+    },
+    "ETTh1_h192": {
+      "dataset": "ETTh1",
+      "horizon": 192,
+      "metric": "mse",
+      "scale": "train-standardized space",
+      "value": 0.41,
+      "tolerance": 0.01,
+      "spec_flaw": {
+        "present": false
+      }
+    },
+    "ETTh1_h336": {
+      "dataset": "ETTh1",
+      "horizon": 336,
+      "metric": "mse",
+      "scale": "train-standardized space",
+      "value": 0.432,
+      "tolerance": 0.0086,
+      "spec_flaw": {
+        "present": false
+      }
+    },
+    "ETTh1_h720": {
+      "dataset": "ETTh1",
+      "horizon": 720,
+      "metric": "mse",
+      "scale": "train-standardized space",
+      "value": 0.444,
+      "tolerance": 0.0089,
+      "spec_flaw": {
+        "present": false
+      }
+    },
+    "ETTh2_h96": {
+      "dataset": "ETTh2",
+      "horizon": 96,
+      "metric": "mse",
+      "scale": "train-standardized space",
+      "value": 0.275,
+      "tolerance": 0.0055,
+      "spec_flaw": {
+        "present": false
+      }
+    },
+    "ETTh2_h192": {
+      "dataset": "ETTh2",
+      "horizon": 192,
+      "metric": "mse",
+      "scale": "train-standardized space",
+      "value": 0.34,
+      "tolerance": 0.01,
+      "spec_flaw": {
+        "present": false
+      }
+    },
+    "ETTh2_h336": {
+      "dataset": "ETTh2",
+      "horizon": 336,
+      "metric": "mse",
+      "scale": "train-standardized space",
+      "value": 0.362,
+      "tolerance": 0.0072,
+      "spec_flaw": {
+        "present": false
+      }
+    },
+    "ETTh2_h720": {
+      "dataset": "ETTh2",
+      "horizon": 720,
+      "metric": "mse",
+      "scale": "train-standardized space",
+      "value": 0.392,
+      "tolerance": 0.0078,
+      "spec_flaw": {
+        "present": false
+      }
+    },
+    "ETTm1_h96": {
+      "dataset": "ETTm1",
+      "horizon": 96,
+      "metric": "mse",
+      "scale": "train-standardized space",
+      "value": 0.302,
+      "tolerance": 0.006,
+      "spec_flaw": {
+        "present": false
+      }
+    },
+    "ETTm1_h192": {
+      "dataset": "ETTm1",
+      "horizon": 192,
+      "metric": "mse",
+      "scale": "train-standardized space",
+      "value": 0.34,
+      "tolerance": 0.008,
+      "spec_flaw": {
+        "present": false
+      }
+    },
+    "ETTm1_h336": {
+      "dataset": "ETTm1",
+      "horizon": 336,
+      "metric": "mse",
+      "scale": "train-standardized space",
+      "value": 0.372,
+      "tolerance": 0.0074,
+      "spec_flaw": {
+        "present": false
+      }
+    },
+    "ETTm1_h720": {
+      "dataset": "ETTm1",
+      "horizon": 720,
+      "metric": "mse",
+      "scale": "train-standardized space",
+      "value": 0.428,
+      "tolerance": 0.0086,
+      "spec_flaw": {
+        "present": false
+      }
+    },
+    "ETTm2_h96": {
+      "dataset": "ETTm2",
+      "horizon": 96,
+      "metric": "mse",
+      "scale": "train-standardized space",
+      "value": 0.164,
+      "tolerance": 0.0033,
+      "spec_flaw": {
+        "present": false
+      }
+    },
+    "ETTm2_h192": {
+      "dataset": "ETTm2",
+      "horizon": 192,
+      "metric": "mse",
+      "scale": "train-standardized space",
+      "value": 0.219,
+      "tolerance": 0.0044,
+      "spec_flaw": {
+        "present": false
+      }
+    },
+    "ETTm2_h336": {
+      "dataset": "ETTm2",
+      "horizon": 336,
+      "metric": "mse",
+      "scale": "train-standardized space",
+      "value": 0.274,
+      "tolerance": 0.0055,
+      "spec_flaw": {
+        "present": false
+      }
+    },
+    "ETTm2_h720": {
+      "dataset": "ETTm2",
+      "horizon": 720,
+      "metric": "mse",
+      "scale": "train-standardized space",
+      "value": 0.37,
+      "tolerance": 0.008,
+      "spec_flaw": {
+        "present": false
+      }
+    },
+    "Weather_h96": {
+      "dataset": "Weather",
+      "horizon": 96,
+      "metric": "mse",
+      "scale": "train-standardized space",
+      "value": 0.174,
+      "tolerance": 0.0035,
+      "spec_flaw": {
+        "present": false
+      }
+    },
+    "Weather_h192": {
+      "dataset": "Weather",
+      "horizon": 192,
+      "metric": "mse",
+      "scale": "train-standardized space",
+      "value": 0.218,
+      "tolerance": 0.0044,
+      "spec_flaw": {
+        "present": false
+      }
+    },
+    "Weather_h336": {
+      "dataset": "Weather",
+      "horizon": 336,
+      "metric": "mse",
+      "scale": "train-standardized space",
+      "value": 0.265,
+      "tolerance": 0.0053,
+      "spec_flaw": {
+        "present": false
+      }
+    },
+    "Weather_h720": {
+      "dataset": "Weather",
+      "horizon": 720,
+      "metric": "mse",
+      "scale": "train-standardized space",
+      "value": 0.333,
+      "tolerance": 0.0067,
+      "spec_flaw": {
+        "present": false
+      }
+    }
+  },
+  "method": "FreqLite"
+}

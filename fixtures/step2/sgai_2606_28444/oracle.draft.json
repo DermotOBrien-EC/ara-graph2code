@@ -1,0 +1,67 @@
+{
+  "_draft": true,
+  "_extraction": {
+    "backend": "frontier",
+    "model": "gpt-5.5",
+    "reasoning_effort": "high",
+    "model_calls": 1,
+    "finish_reason": "stop",
+    "method_class_detector": {
+      "proposal": "stochastic",
+      "evidence": {
+        "deterministic": {},
+        "stochastic": {
+          "epochs": 9,
+          "optimizer": 4,
+          "random-seed": 2,
+          "neural-network": 4,
+          "pretrain-finetune": 1
+        }
+      },
+      "note": "training vocabulary only"
+    },
+    "warnings": [
+      "stochastic draft has no 'imports': the brief defaults to the closed-form stack; add the method's packages (the DLinear fixture needed numpy/pandas/torch)"
+    ],
+    "promote": "review every value and tolerance against the paper, add 'imports' if the method needs packages beyond the closed-form stack, then DELETE the _draft key and save as oracle.json"
+  },
+  "paper_id": "arXiv:2606.28444",
+  "method_class": "stochastic",
+  "requirements_lock": "requirements.lock",
+  "cells": {
+    "MNIST_h1": {
+      "dataset": "MNIST",
+      "horizon": 1,
+      "metric": "accuracy",
+      "scale": "percent",
+      "value": 98.02,
+      "tolerance": 0.05,
+      "spec_flaw": {
+        "present": false
+      }
+    },
+    "Fashion-MNIST_h1": {
+      "dataset": "Fashion-MNIST",
+      "horizon": 1,
+      "metric": "accuracy",
+      "scale": "percent",
+      "value": 89.0,
+      "tolerance": 0.24,
+      "spec_flaw": {
+        "present": false
+      }
+    },
+    "CIF AR-10_h1": {
+      "dataset": "CIF AR-10",
+      "horizon": 1,
+      "metric": "accuracy",
+      "scale": "percent",
+      "value": 52.11,
+      "tolerance": 0.82,
+      "spec_flaw": {
+        "present": false
+      }
+    }
+  },
+  "method": "S-GAI (full, highlighted threshold)"
+}

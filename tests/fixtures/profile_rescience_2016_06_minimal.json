@@ -1,0 +1,62 @@
+{
+  "paper_id": "rescience_2016_06_minimal",
+  "nodes_source": [
+    {
+      "node_id": "src_code_archive",
+      "name": "Code archive",
+      "source_quote": "The original code archive is used for reproduction.",
+      "reproducibility_score": 100
+    },
+    {
+      "node_id": "src_observations",
+      "name": "Observation data",
+      "source_quote": "The observation data are the empirical inputs.",
+      "reproducibility_score": 100
+    }
+  ],
+  "nodes_process": [
+    {
+      "node_id": "meth_01",
+      "process_type": "method",
+      "name": "Prepare execution environment",
+      "input_ids": ["src_code_archive"],
+      "outcomes": ["environment_config"],
+      "source_quote": "The environment is prepared from the code archive.",
+      "reproducibility_score": 90
+    },
+    {
+      "node_id": "meth_02",
+      "process_type": "method",
+      "name": "Preprocess observations",
+      "input_ids": ["src_observations", "environment_config"],
+      "outcomes": ["clean_observations"],
+      "source_quote": "Observations are cleaned before analysis.",
+      "reproducibility_score": 90
+    },
+    {
+      "node_id": "meth_03",
+      "process_type": "experiment",
+      "name": "Run reproduction analysis",
+      "input_ids": ["clean_observations", "environment_config"],
+      "outcomes": ["sink_fig2", "sink_tab1"],
+      "source_quote": "The reproduction analysis generates Figure 2 and Table 1.",
+      "reproducibility_score": 90
+    }
+  ],
+  "nodes_sink": [
+    {
+      "node_id": "sink_fig2",
+      "name": "Figure 2",
+      "input_ids": ["analysis_curve"],
+      "source_quote": "Figure 2 plots the reproduced analysis curve.",
+      "reproducibility_score": 80
+    },
+    {
+      "node_id": "sink_tab1",
+      "name": "Table 1",
+      "input_ids": ["analysis_summary"],
+      "source_quote": "Table 1 summarizes reproduced results.",
+      "reproducibility_score": 80
+    }
+  ]
+}

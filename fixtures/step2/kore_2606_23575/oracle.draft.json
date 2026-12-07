@@ -1,0 +1,173 @@
+{
+  "_draft": true,
+  "_extraction": {
+    "backend": "frontier",
+    "model": "gpt-5.5",
+    "reasoning_effort": "high",
+    "model_calls": 1,
+    "finish_reason": "stop",
+    "method_class_detector": {
+      "proposal": null,
+      "evidence": {
+        "deterministic": {
+          "closed-form": 77,
+          "least-squares": 8,
+          "ols": 45,
+          "normal-equations": 3
+        },
+        "stochastic": {
+          "learning-rate": 1,
+          "optimizer": 12,
+          "random-seed": 2,
+          "neural-network": 1,
+          "deep-learning": 3
+        }
+      },
+      "note": "ambiguous: both vocabularies present \u2014 declare method_class explicitly in oracle.json"
+    },
+    "warnings": [],
+    "promote": "review every value and tolerance against the paper, add 'imports' if the method needs packages beyond the closed-form stack, then DELETE the _draft key and save as oracle.json. Calibrate promoted tolerances per docs/adr/0006-tolerance-calibration.md",
+    "post_edits": [
+      "2026-07-11 fixture-side mechanical edits before human review: dataset keys -> staged CSV stems (data_manifest.json), scale -> 'test' (tabular vocabulary), task_shape=tabular added; values/tolerances untouched (ADR-0006 deterministic rule already satisfied)"
+    ]
+  },
+  "paper_id": "arXiv:2606.23575",
+  "method_class": "deterministic",
+  "requirements_lock": "requirements.lock",
+  "cells": {
+    "Nguyen-1_test": {
+      "dataset": "Nguyen-1",
+      "horizon": 1,
+      "metric": "rmse",
+      "scale": "test",
+      "value": 0.000759,
+      "tolerance": 7.59e-06,
+      "spec_flaw": {
+        "present": false
+      }
+    },
+    "Nguyen-4_test": {
+      "dataset": "Nguyen-4",
+      "horizon": 1,
+      "metric": "rmse",
+      "scale": "test",
+      "value": 0.002063,
+      "tolerance": 2.063e-05,
+      "spec_flaw": {
+        "present": false
+      }
+    },
+    "Nguyen-5_test": {
+      "dataset": "Nguyen-5",
+      "horizon": 1,
+      "metric": "rmse",
+      "scale": "test",
+      "value": 0.000252,
+      "tolerance": 2.52e-06,
+      "spec_flaw": {
+        "present": false
+      }
+    },
+    "Nguyen-7_test": {
+      "dataset": "Nguyen-7",
+      "horizon": 1,
+      "metric": "rmse",
+      "scale": "test",
+      "value": 0.001108,
+      "tolerance": 1.108e-05,
+      "spec_flaw": {
+        "present": false
+      }
+    },
+    "Nguyen-9-2d-add_test": {
+      "dataset": "Nguyen-9-2d-add",
+      "horizon": 1,
+      "metric": "rmse",
+      "scale": "test",
+      "value": 0.0004,
+      "tolerance": 4e-06,
+      "spec_flaw": {
+        "present": false
+      }
+    },
+    "Nguyen-10-2d-int_test": {
+      "dataset": "Nguyen-10-2d-int",
+      "horizon": 1,
+      "metric": "rmse",
+      "scale": "test",
+      "value": 0.000665,
+      "tolerance": 6.65e-06,
+      "spec_flaw": {
+        "present": false
+      }
+    },
+    "Friedman-1-5d_test": {
+      "dataset": "Friedman-1-5d",
+      "horizon": 1,
+      "metric": "rmse",
+      "scale": "test",
+      "value": 0.009275,
+      "tolerance": 9.275e-05,
+      "spec_flaw": {
+        "present": false
+      }
+    },
+    "Friedman-2-4d_test": {
+      "dataset": "Friedman-2-4d",
+      "horizon": 1,
+      "metric": "rmse",
+      "scale": "test",
+      "value": 0.084253,
+      "tolerance": 0.00084253,
+      "spec_flaw": {
+        "present": false
+      }
+    },
+    "Franke-2d_test": {
+      "dataset": "Franke-2d",
+      "horizon": 1,
+      "metric": "rmse",
+      "scale": "test",
+      "value": 0.004756,
+      "tolerance": 4.756e-05,
+      "spec_flaw": {
+        "present": false
+      }
+    },
+    "Oscillator_test": {
+      "dataset": "Oscillator",
+      "horizon": 1,
+      "metric": "rmse",
+      "scale": "test",
+      "value": 0.005638,
+      "tolerance": 5.638e-05,
+      "spec_flaw": {
+        "present": false
+      }
+    },
+    "SparseAdd-20d_test": {
+      "dataset": "SparseAdd-20d",
+      "horizon": 1,
+      "metric": "rmse",
+      "scale": "test",
+      "value": 0.003199,
+      "tolerance": 3.199e-05,
+      "spec_flaw": {
+        "present": false
+      }
+    },
+    "SparsePair-10d_test": {
+      "dataset": "SparsePair-10d",
+      "horizon": 1,
+      "metric": "rmse",
+      "scale": "test",
+      "value": 0.001722,
+      "tolerance": 1.722e-05,
+      "spec_flaw": {
+        "present": false
+      }
+    }
+  },
+  "method": "KORE (Kolmogorov-optimal Order-aware Resolution Estimation)",
+  "task_shape": "tabular"
+}

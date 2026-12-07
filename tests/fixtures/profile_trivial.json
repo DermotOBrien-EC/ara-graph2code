@@ -1,0 +1,19 @@
+{
+  "paper_id": "fixture_trivial",
+  "nodes_source": [
+    {"node_id": "src_demo", "name": "Demo dataset", "reproducibility_score": 100}
+  ],
+  "nodes_process": [
+    {
+      "node_id": "meth_01",
+      "process_type": "method",
+      "name": "Train a model on the demo dataset",
+      "input_ids": ["src_demo"],
+      "outcomes": ["sink_fig1"],
+      "reproducibility_score": 80
+    }
+  ],
+  "nodes_sink": [
+    {"node_id": "sink_fig1", "name": "Figure 1", "input_ids": [], "reproducibility_score": 90}
+  ]
+}
